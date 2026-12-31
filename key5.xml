@@ -1,53 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- fetched from root3rb -->
+<!-- fetched from root3rb13 -->
 <AndroidAttestation>
     <NumberOfKeyboxes>1</NumberOfKeyboxes>
-    <Keybox DeviceID="1cbf4619a32a28bb691bd8b37d73d1d2">
+    <Keybox DeviceID="c942f71cfe8edbf507746a09ccc61763">
         <Key algorithm="ecdsa">
             <PrivateKey format="pem">
                 -----BEGIN EC PRIVATE KEY-----
-                MHcCAQEEIJT1CMnCfKoQcQyhUTKrQuaoXIUxHV0N9p6AcxXDquoKoAoGCCqGSM49
-                AwEHoUQDQgAEv7SKQnTL5dxF0P4sKxHYaL21Fg/yViDbT5LPUK7UXfd/QcpAr19W
-                h1ucR6xhLNIVQMNI8f+JLl92in006fcHqg==
+                MHcCAQEEICynHmSqzs/PBmASPoQHhZejfZkYLrfsza90mCLlHEhooAoGCCqGSM49
+                AwEHoUQDQgAEmlmGLGDsyXoOwJRQooHALx+FC8WW4ZQHsmrs7Qa+Sm0TbnagTXAX
+                jmx4AVIiQx/DmAn7rBRzOjth3f8uRY51bQ==
                 -----END EC PRIVATE KEY-----
             </PrivateKey>
             <CertificateChain>
                 <NumberOfCertificates>4</NumberOfCertificates>
                 <Certificate format="pem">
                     -----BEGIN CERTIFICATE-----
-                    MIIB/zCCAaSgAwIBAgIQHL9GGaMqKLtpG9izfXPR0jAKBggqhkjOPQQDAjApMRMw
-                    EQYDVQQKEwpHb29nbGUgTExDMRIwEAYDVQQDEwlEcm9pZCBDQTMwHhcNMjYxMjI4
-                    MDgyMDU5WhcNMjcwMTExMDk0NzIzWjA5MQwwCgYDVQQKEwNURUUxKTAnBgNVBAMT
-                    IDFjYmY0NjE5YTMyYTI4YmI2OTFiZDhiMzdkNzNkMWQyMFkwEwYHKoZIzj0CAQYI
-                    KoZIzj0DAQcDQgAEv7SKQnTL5dxF0P4sKxHYaL21Fg/yViDbT5LPUK7UXfd/QcpA
-                    r19Wh1ucR6xhLNIVQMNI8f+JLl92in006fcHqqOBnTCBmjAdBgNVHQ4EFgQUfUe1
-                    kNUfiCrmtiysWBV1bue+CZowHwYDVR0jBBgwFoAUdJfqPqDobmlYrtP1jBav6UCs
-                    cQUwDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAgQwNwYKKwYBBAHWeQIB
-                    HgQppQEYQANmWGlhb21pBaEBbE5PVF9BUFBST1ZFRAcaATUoJQhlZ3JlZW4wCgYI
-                    KoZIzj0EAwIDSQAwRgIhAOKHQf0SRryw0UCFMAE0hlydj2MCJWxBdGrSLpIte8dm
-                    AiEApOsnjgxLiIWYJP72srboTSb0E5x1Ed46ARe+tMOfc44=
+                    MIIB/zCCAaagAwIBAgIRAMlC9xz+jtv1B3RqCczGF2MwCgYIKoZIzj0EAwIwKTET
+                    MBEGA1UEChMKR29vZ2xlIExMQzESMBAGA1UEAxMJRHJvaWQgQ0EzMB4XDTI2MTIy
+                    ODIzMzgxNVoXDTI3MDExMjIxMDg0M1owOTEMMAoGA1UEChMDVEVFMSkwJwYDVQQD
+                    EyBjOTQyZjcxY2ZlOGVkYmY1MDc3NDZhMDljY2M2MTc2MzBZMBMGByqGSM49AgEG
+                    CCqGSM49AwEHA0IABJpZhixg7Ml6DsCUUKKBwC8fhQvFluGUB7Jq7O0GvkptE252
+                    oE1wF45seAFSIkMfw5gJ+6wUczo7Yd3/LkWOdW2jgZ4wgZswHQYDVR0OBBYEFGWC
+                    ZTUP//EQxf/6UkhpTDSje8txMB8GA1UdIwQYMBaAFNYd4dONhxW3YgqX7OVJi6JK
+                    6MgxMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgIEMDgGCisGAQQB1nkC
+                    AR4EKqUBGQgAA2ZYaWFvbWkFoQFsTk9UX0FQUFJPVkVEBxoBNSlRCGVncmVlbjAK
+                    BggqhkjOPQQDAgNHADBEAiAdJ9FMPEGpK9OC9KYiXnp5PuemyPEwggQgG08w3olZ
+                    TgIgYvrCz7+ewqI5ZXTAiwKYFC6vZIG1vShWKT+dE6mW1E8=
                     -----END CERTIFICATE-----
                 </Certificate>
                 <Certificate format="pem">
                     -----BEGIN CERTIFICATE-----
-                    MIIC7zCCAnagAwIBAgIUALlbJc3CtmB1uHhqqiy3n1kopQUwCgYIKoZIzj0EAwMw
-                    KTETMBEGA1UEChMKR29vZ2xlIExMQzESMBAGA1UEAxMJRHJvaWQgQ0EyMB4XDTI2
-                    MTIyOTIzMDc0OFoXDTI3MDMwOTIzMDc0N1owKTETMBEGA1UEChMKR29vZ2xlIExM
-                    QzESMBAGA1UEAxMJRHJvaWQgQ0EzMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE
-                    9ltSk+8YwMQGg/CwyFcl3UeGVkNIh10GMRNtg4xvU8S9JjT0TR3HnuIE5aG1SnJx
-                    a7TauVcqw2gEPewEQ8z8eKOCAXowggF2MA4GA1UdDwEB/wQEAwICBDAPBgNVHRMB
-                    Af8EBTADAQH/MB0GA1UdDgQWBBR0l+o+oOhuaViu0/WMFq/pQKxxBTAfBgNVHSME
-                    GDAWgBTMylCGTGvbSgbqpexMK0tibNtdkzCBjQYIKwYBBQUHAQEEgYAwfjB8Bggr
-                    BgEFBQcwAoZwaHR0cDovL3ByaXZhdGVjYS1jb250ZW50LTY5OGUxMDcxLTAwMDAt
-                    MjI3Ni1iZDEwLTg4M2QyNGYyZTY3Yy5zdG9yYWdlLmdvb2dsZWFwaXMuY29tLzQx
-                    NjdkMGNjODc0NDBiNjM1MDUwL2NhLmNydDCBggYDVR0fBHsweTB3oHWgc4ZxaHR0
-                    cDovL3ByaXZhdGVjYS1jb250ZW50LTY5OGUxMDcxLTAwMDAtMjI3Ni1iZDEwLTg4
-                    M2QyNGYyZTY3Yy5zdG9yYWdlLmdvb2dsZWFwaXMuY29tLzQxNjdkMGNjODc0NDBi
-                    NjM1MDUwL2NybC5jcmwwCgYIKoZIzj0EAwMDZwAwZAIwI/u6i+F7/9f8fiFi6HHI
-                    ppqZ8v/2SPfKCOdxkJry2p4QBaL7TraT9QZhcZl9ARvyAjAsebXY5b99q1H3xa6y
-                    3tromIs9rHiq6d7/JxHA/lbkxdwyUSwj6BmQfrmy7Gzzl1g=
+                    MIIC7zCCAnWgAwIBAgITJznWZ4i3270xBeglgTwLr6DAsjAKBggqhkjOPQQDAzAp
+                    MRMwEQYDVQQKEwpHb29nbGUgTExDMRIwEAYDVQQDEwlEcm9pZCBDQTIwHhcNMjYx
+                    MjI5MjM1MTMzWhcNMjcwMzA5MjM1MTMyWjApMRMwEQYDVQQKEwpHb29nbGUgTExD
+                    MRIwEAYDVQQDEwlEcm9pZCBDQTMwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARS
+                    u0n7dxdqD/NrUAv50LyCfRy9haAicX18dsX+aKOOuGSpmMOB53su5hrbXRFeMN4F
+                    ZY40ssxSOnM3rzMLnjkPo4IBejCCAXYwDgYDVR0PAQH/BAQDAgIEMA8GA1UdEwEB
+                    /wQFMAMBAf8wHQYDVR0OBBYEFNYd4dONhxW3YgqX7OVJi6JK6MgxMB8GA1UdIwQY
+                    MBaAFMzKUIZMa9tKBuql7EwrS2Js212TMIGNBggrBgEFBQcBAQSBgDB+MHwGCCsG
+                    AQUFBzAChnBodHRwOi8vcHJpdmF0ZWNhLWNvbnRlbnQtNjk4ZTAyMzYtMDAwMC0y
+                    MjY2LTllYzMtODgzZDI0ZjU0ZGM0LnN0b3JhZ2UuZ29vZ2xlYXBpcy5jb20vMjFk
+                    ZjQzYmU5ZDRmNGE1NTRkZDgvY2EuY3J0MIGCBgNVHR8EezB5MHegdaBzhnFodHRw
+                    Oi8vcHJpdmF0ZWNhLWNvbnRlbnQtNjk4ZTAyMzYtMDAwMC0yMjY2LTllYzMtODgz
+                    ZDI0ZjU0ZGM0LnN0b3JhZ2UuZ29vZ2xlYXBpcy5jb20vMjFkZjQzYmU5ZDRmNGE1
+                    NTRkZDgvY3JsLmNybDAKBggqhkjOPQQDAwNoADBlAjA0oOvG5W04+5cgfG/4Ks02
+                    SFMdFIlgaxnDfimiSr/wvob9IfAmPmOnHcuFz14st9kCMQCsPDJAjX9fhbyR8bkZ
+                    qI01nrWDL8S7szJuJA8sGv4DgTvLTEdoVY4VmDpb95rGW7g=
                     -----END CERTIFICATE-----
                 </Certificate>
+                yyurriii i$ no7 l3giittttt [afc3bfb5]
                 <Certificate format="pem">
                     -----BEGIN CERTIFICATE-----
                     MIICZjCCAeugAwIBAgIRAJJCUBkZA+O6ZTIO/WoghfswCgYIKoZIzj0EAwMwUjEc
@@ -84,4 +85,5 @@
             </CertificateChain>
         </Key>
     </Keybox>
+    y_u_r_i_~~~$_teaaa_ll_s_kkk3y_sss_ [9bed48c1][4cf87a]
 </AndroidAttestation>
